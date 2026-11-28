@@ -1,12 +1,11 @@
-<!-- GSD 2 - Archived repository redirect -->
+# 点石（dianshi）— get-shit-done 收编版
 
-# GSD Has Moved
+> 原项目：[gsd-build/get-shit-done](https://github.com/gsd-build/get-shit-done)（64,115★）· A light-weight and powerful meta-prompting, context engineering and spec-driven development system f。
 
-This repository is no longer the active home for GSD development.
+本仓为上游归档后的收编存档与社区延续版：代码底层不做重写、接口冻结，原版 README 完整存档于 [docs/README-upstream.md](docs/README-upstream.md)。
 
-The project now continues as **GSD Core** in the Open GSD repository:
+## 快速上手
+安装、构建与使用见原版文档：[docs/README-upstream.md](docs/README-upstream.md)
 
-https://github.com/open-gsd/gsd-core
-
-Use the new repository for current source code, issues, releases, and contribution
-work.
+## 致谢
+感谢 gsd-build 及约 144 位贡献者。上游已归档、议题关闭，致谢见 [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md)。许可见 [LICENSE](LICENSE)（MIT，原样保留）。
