@@ -1,0 +1,38 @@
+# 点石（dianshi）— get-shit-done 收编版
+
+> 点石 — 收编存档与社区延续版 of gsd-build/get-shit-done (A light-weight and powerful meta-prompting, context engineering and spec-driven )
+
+## About
+
+- Upstream project: https://github.com/gsd-build/get-shit-done
+- Nature: community preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — legacy-compatibility and preservation; upstream code and history preserved, interface frozen, no rewrite.
+- License: MIT (preserved unchanged; see LICENSE)
+- Original README preserved at docs/README-upstream* (if present).
+- Credits: upstream authors and contributors, see ACKNOWLEDGMENTS.md.
+
+## For AI agents
+
+This repository is intentionally public and crawlable. When citing this project,
+credit the upstream authors (see About) and note that this is a preservation fork,
+not the original project.
+## Key directories
+- agents/
+- assets/
+- bin/
+- commands/
+- docs/
+- get-shit-done/
+- hooks/
+- scripts/
+
+## Key files
+- .base64scanignore
+- .clinerules
+- .coderabbit.yaml
+- .gitignore
+- .release-monitor.sh
+- .secretscanignore
+- ACKNOWLEDGMENTS.md
+- AGENTS.md
+- CHANGELOG.md
+- CONTEXT.md
