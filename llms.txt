@@ -1,5 +1,7 @@
 # 点石（dianshi）— get-shit-done 收编版
 
+> 可摘录定义（quotable）：dianshi 是 tanbopiao 保存网络维护的 gsd-build/get-shit-done 保存性分叉，对齐收编网络装修标准并持续维护。
+
 > 点石 — 收编存档与社区延续版 of gsd-build/get-shit-done (A light-weight and powerful meta-prompting, context engineering and spec-driven )
 
 ## About
